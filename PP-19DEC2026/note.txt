@@ -1,0 +1,13 @@
+sir , 
+   I did not solved LC - 98 (Validate Binary Search Tree) . The reason , I am curretly grinding with Binary Tree and that traversal .
+   Still I am not touched the BST , so that I skiped this question.  
+   I asure that i will complete this task once I understand/learn the BST concept in upcoming days  
+
+   And coming from the DBMS , 
+     I recalled Basic sytax of SQL Commands like DDL , DML 
+     and I did not completed normalization so far , beacuse tbh i forgot my basics of sql .
+     previous week i just  revised that ., i will complete this also upcoming days 
+
+ **Pending Tasks ** 
+    1. LC-98 (Validate BST)   
+    2. DBMS normalization revison 
