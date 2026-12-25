@@ -1,7 +1,7 @@
 import java.util.*;
 
 /*  
-   Scenario Coding (45 mins)
+Scenario Coding (45 mins)
 Build an Idempotent Payment / Order Ledger Processor in C++ and java
 Input: Sequential transfer events (txn_id, idempotency_key, from_acc, to_acc, amount)
 
